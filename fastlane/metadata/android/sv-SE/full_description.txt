@@ -1,0 +1,7 @@
+Fucks Given hjälper dig att hålla reda på sådant som fått dig att bry dig. När något händer som du i onödan bryr dig om kan du anteckna det med ett tryck. Appen skapar ett diagram över hur mycket du har brytt dig, så att du kan sträva efter att inte bry dig alls.
+ 
+Med Fucks Given kan du säkerhetskopiera dina data. Det har också ett snyggt mörkt läge som kan aktiveras automatiskt enligt systemets tema. Det fungerar även på din smartklocka.
+
+Webbplats: <a href="https://www.crazymarvin.com/fucks-given">https://www.crazymarvin.com/fucks-given</a>
+Översätt Fucks Given: <a href="https://hosted.weblate.org/engage/fucksgiven/">https://hosted.weblate.org/engage/fucks-given/</a> 
+Källkod på GitHub: <a href="https://github.com/Crazy-Marvin/FucksGiven">https://github.com/Crazy-Marvin/FucksGiven</a>
