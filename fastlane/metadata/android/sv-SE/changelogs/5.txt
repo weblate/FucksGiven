@@ -1,0 +1,11 @@
+- 🖋️ Redigera befintliga poster (#98)
+- 📅 Dagens datum för nya poster (#97)
+- 🚨 Tog bort onödig QUERY_ALL_PACKAGES (#94)
+- 🕶️ Snyggare mörkt läge (#95)
+- 🐛 Felrättningar
+- ⚙️ Uppdaterade beroenden
+- 🗺️ Uppdaterade översättningar
+
+Tack till alla bidragsgivare och översättare! 😘
+Vissa får krascher (#99 och #100). Kommentera om uppdateringen hjälpte. 🙏
+Rapportera problem på https://github.com/Crazy-Marvin/FucksGiven/ eller översätt på https://hosted.weblate.org/engage/fucks-given/. 🚀

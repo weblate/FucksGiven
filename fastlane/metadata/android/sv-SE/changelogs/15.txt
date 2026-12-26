@@ -1,0 +1,4 @@
+- 🧹 Underhåll av Wear OS by Google
+
+Ett stort tack till alla bidragsgivare och översättare. 😘
+Rapportera gärna problem och skicka rättningar på https://github.com/Crazy-Marvin/FucksGiven/ eller översättningar på https://hosted.weblate.org/engage/fucks-given/. 🚀

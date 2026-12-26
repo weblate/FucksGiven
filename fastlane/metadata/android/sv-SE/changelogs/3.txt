@@ -1,0 +1,3 @@
+- 🐛 Felrättningar
+- ⚙️ Uppdaterade beroenden
+- 🗺️ Uppdaterade översättningar
